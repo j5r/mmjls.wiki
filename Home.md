@@ -44,7 +44,11 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 - **[recompute_parameters]** Use this function whenever you change some of the [parameters](#Parameters-of-the-MMJLS) since it will recompute the operators.
 
+---------------
+
 - **[compute_Z]** Use this function to compute the 2nd moment **X** irrespectively of the continuous or discrete domain. This is a discrete process and we call it **Z_r**.
+
+---------------
 
 - **[c_markovch]** This function is used to simulate a continuous-time Markov chain.
 
@@ -54,7 +58,11 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 - **[simulate_Yr_montecarlo]** Use this function to perform a Monte Carlo simulation to compute the expected value of **Y_r**. This function just makes calls to the previous one and takes the statistical mean.
 
+---------------
+
 - **[define_domain]** Use this function to append some data to the Struct gotten from **parse_mmjls** or **validate_mmjls**. These data regard the domain in which you want to perform simulations.
+
+---------------
 
 - **[simulate_x_once]** Use this function to evolve the MMJLS of **x** over time.
 
