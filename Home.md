@@ -32,32 +32,32 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 > For each of the following functions, you can have more detailed help by typing **help functionName**.
 
-- **parse_mmjls** Use this function to parse the [parameters](#Parameters-of-the-MMJLS) of the MMJLS into a struct, with the aforementioned fields. Do it whenever you are sure about the dimension compatibility of the parameters. In case you are not sure, use the next function to validate these parameters and raise the respective errors.
+- **[parse_mmjls]** Use this function to parse the [parameters](#Parameters-of-the-MMJLS) of the MMJLS into a struct, with the aforementioned fields. Do it whenever you are sure about the dimension compatibility of the parameters. In case you are not sure, use the next function to validate these parameters and raise the respective errors.
 
-- **validate_mmjls** Use this function to parse the [parameters](#Parameters-of-the-MMJLS) of the MMJLS into a struct, with the aforementioned fields. It will raise errors if some data do not make sense or are not compatible.
+- **[validate_mmjls]** Use this function to parse the [parameters](#Parameters-of-the-MMJLS) of the MMJLS into a struct, with the aforementioned fields. It will raise errors if some data do not make sense or are not compatible.
 
-- **generate_parameters** Use this function to generate some valid data for the MMJLS.
+- **[generate_parameters]** Use this function to generate some valid data for the MMJLS.
 
-- **generate_parameters_with_T_well_defined** Use this function to generate some valid data for the MMJLS with a well defined `opT`.
+- **[generate_parameters_with_T_well_defined]** Use this function to generate some valid data for the MMJLS with a well defined `opT`.
 
-- **generate_parameters_with_T_stable** Use this function to generate some valid data for the MMJLS with a stable `opT`.
+- **[generate_parameters_with_T_stable]** Use this function to generate some valid data for the MMJLS with a stable `opT`.
 
-- **recompute_parameters** Use this function whenever you change some of the [parameters](#Parameters-of-the-MMJLS) since it will recompute the operators.
+- **[recompute_parameters]** Use this function whenever you change some of the [parameters](#Parameters-of-the-MMJLS) since it will recompute the operators.
 
-- **compute_Z** Use this function to compute the 2nd moment **X** irrespectively of the continuous or discrete domain. This is a discrete process and we call it **Z_r**.
+- **[compute_Z]** Use this function to compute the 2nd moment **X** irrespectively of the continuous or discrete domain. This is a discrete process and we call it **Z_r**.
 
-- **c_markovch** This function is used to simulate a continuous-time Markov chain.
+- **[c_markovch]** This function is used to simulate a continuous-time Markov chain.
 
-- **d_markovch** This function is used to simulate a discrete-time Markov chain.
+- **[d_markovch]** This function is used to simulate a discrete-time Markov chain.
 
-- **simulate_Yr_once** Use this function to compute the 2nd moment **X** based on the exponentially distributed length of stay in the continuous domain. This is a discrete process and we call it **Y_r**. It depends upon the length of stay (time ~ exponential(sigma)). The expected value of **Y_r** is **Z_r**.
+- **[simulate_Yr_once]** Use this function to compute the 2nd moment **X** based on the exponentially distributed length of stay in the continuous domain. This is a discrete process and we call it **Y_r**. It depends upon the length of stay (time ~ exponential(sigma)). The expected value of **Y_r** is **Z_r**.
 
-- **simulate_Yr_montecarlo** Use this function to perform a Monte Carlo simulation to compute the expected value of **Y_r**. This function just makes calls to the previous one and takes the statistical mean.
+- **[simulate_Yr_montecarlo]** Use this function to perform a Monte Carlo simulation to compute the expected value of **Y_r**. This function just makes calls to the previous one and takes the statistical mean.
 
-- **define_domain** Use this function to append some data to the Struct gotten from **parse_mmjls** or **validate_mmjls**. These data regard the domain in which you want to perform simulations.
+- **[define_domain]** Use this function to append some data to the Struct gotten from **parse_mmjls** or **validate_mmjls**. These data regard the domain in which you want to perform simulations.
 
-- **simulate_x_once** Use this function to evolve the MMJLS of **x** over time.
+- **[simulate_x_once]** Use this function to evolve the MMJLS of **x** over time.
 
-- **simulate_x_montecarlo**  Use this function to perform a Monte Carlo simulation to compute the expected value of **x**. This function just makes calls to the previous one and takes the statistical mean.
+- **[simulate_x_montecarlo]**  Use this function to perform a Monte Carlo simulation to compute the expected value of **x**. This function just makes calls to the previous one and takes the statistical mean.
 
 
