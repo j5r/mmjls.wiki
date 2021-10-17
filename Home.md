@@ -25,7 +25,7 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 `opBoldA`          | `(nnN, nnN)`      | Operator that plays the role of the expected action of `opAd` on the MMJLS context.
 `opT`              | `(nnN, nnN)`      | Operator that plays the role of both `opL`and `opBoldA`. It is used for stability analysis.
 `radiuses`         | `struct(ctime, dtime)` | Struct that computes the largest eigenvalue of the operators of interest.
-`opT_is_well_defined` | `(1, 1)`| **Boolean**. There is a condition that makes `opL` to be well defined, and consequently `opT`. <br> This boolean explicit it.
+`opT_is_well_defined` | `(1, 1)`| **Boolean**. There is a condition that makes `opL` to be well defined, and consequently `opT`. This boolean explicit it.
 `opT_is_stable`    | `(1, 1)`          | **Boolean**. This boolean explicit whether `opT` is stable (its largest eigenvalue is inside the unit circle).
 
 # Code
