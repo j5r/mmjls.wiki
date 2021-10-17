@@ -46,7 +46,7 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 ---------------
 
-- **[compute_Z]** Use this function to compute the 2nd moment **X** irrespectively of the continuous or discrete domain. This is a discrete process and we call it **Z_r**.
+- **[compute_Z]** Use this function to compute the 2nd moment **X** irrespectively of the continuous or discrete domain. This is a discrete process and we call it **Z(r)**. It uses `opT` to compute **Z(r)**.
 
 ---------------
 
@@ -54,9 +54,9 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 - **[d_markovch]** This function is used to simulate a discrete-time Markov chain.
 
-- **[simulate_Yr_once]** Use this function to compute the 2nd moment **X** based on the exponentially distributed length of stay in the continuous domain. This is a discrete process and we call it **Y_r**. It depends upon the length of stay (time ~ exponential(sigma)). The expected value of **Y_r** is **Z_r**.
+- **[simulate_Yr_once]** Use this function to compute the 2nd moment **X** based on the exponentially distributed length of stay in the continuous domain. This is a discrete process and we call it **Y(r)**. It depends upon the length of stay (time ~ exponential(sigma)). The expected value of **Y(r)** is **Z(r)**. It uses `opAc` and `opAd` to compute **Y(r)**.
 
-- **[simulate_Yr_montecarlo]** Use this function to perform a Monte Carlo simulation to compute the expected value of **Y_r**. This function just makes calls to the previous one and takes the statistical mean.
+- **[simulate_Yr_montecarlo]** Use this function to perform a Monte Carlo simulation to compute the expected value of **Y(r)**. This function just makes calls to the previous one and takes the statistical mean.
 
 ---------------
 
@@ -64,8 +64,8 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 ---------------
 
-- **[simulate_x_once]** Use this function to evolve the MMJLS of **x** over time.
+- **[simulate_x_once]** Use this function to evolve the MMJLS of **x(t)** over time. It uses `Ac` and `Ad` to compute **x(t)**.
 
-- **[simulate_x_montecarlo]**  Use this function to perform a Monte Carlo simulation to compute the expected value of **x**. This function just makes calls to the previous one and takes the statistical mean.
+- **[simulate_x_montecarlo]**  Use this function to perform a Monte Carlo simulation to compute the expected value of **x(t)**. This function just makes calls to the previous one and takes the statistical mean.
 
 
