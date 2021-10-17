@@ -19,8 +19,8 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 **Parameter Name** | **Shape or type** | **Description**
 :----------------- | :---------------- | :--------------
-`opAd`             | `(nnN, nnN)`      | Operator `A_1`. See [Costa et al. (2005), Eq. 3.12d](https://doi.org/10.1007/b138575). It evolves the 2nd moment <br> variable **X_i** for all **i** in the Markov state space through discrete-time, as vectorized matrices. 
-`opAc`             | `(nnN, nnN)`      | Operator `A`. See [Costa et al. (2013), Eq. 3.25](https://www.doi.org/10.1007/978-3-642-34100-7). It evolves the 2nd moment variable <br> **X_i** for all **i** in the Markov state space through continuous-time, as vectorized matrices.
+`opAd`             | `(nnN, nnN)`      | Operator `A_1`. See [Costa et al. (2005), Eq. 3.12d](https://doi.org/10.1007/b138575). It evolves the 2nd moment variable **X_i** for all **i** in the Markov state space through discrete-time, as vectorized matrices. 
+`opAc`             | `(nnN, nnN)`      | Operator `A`. See [Costa et al. (2013), Eq. 3.25](https://www.doi.org/10.1007/978-3-642-34100-7). It evolves the 2nd moment variable **X_i** for all **i** in the Markov state space through continuous-time, as vectorized matrices.
 `opL`              | `(nnN, nnN)`      | Operator that plays the role of the expected action of `opAc` on the MMJLS context.
 `opBoldA`          | `(nnN, nnN)`      | Operator that plays the role of the expected action of `opAd` on the MMJLS context.
 `opT`              | `(nnN, nnN)`      | Operator that plays the role of both `opL`and `opBoldA`. It is used for stability analysis.
