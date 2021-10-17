@@ -32,6 +32,8 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 > For each of the following functions, you can have more detailed help by typing **help functionName**.
 
+### Data structure, data validation, and data generation
+
 - **[parse_mmjls]** Use this function to parse the [parameters](#Parameters-of-the-MMJLS) of the MMJLS into a struct, with the aforementioned fields. Do it whenever you are sure about the dimension compatibility of the parameters. In case you are not sure, use the next function to validate these parameters and raise the respective errors.
 
 - **[validate_mmjls]** Use this function to parse the [parameters](#Parameters-of-the-MMJLS) of the MMJLS into a struct, with the aforementioned fields. It will raise errors if some data do not make sense or are not compatible.
@@ -46,9 +48,13 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 ---------------
 
+### Second Moment Variable **Z(r)**
+
 - **[compute_Z]** Use this function to compute the 2nd moment **X** irrespectively of the continuous or discrete domain. This is a discrete process and we call it **Z(r)**. It uses `opT` to compute **Z(r)**.
 
 ---------------
+
+### Second Moment Variable **Y(r)**
 
 - **[c_markovch]** This function is used to simulate a continuous-time Markov chain.
 
@@ -60,9 +66,13 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 ---------------
 
+### Domain definition
+
 - **[define_domain]** Use this function to append some data to the Struct gotten from **parse_mmjls** or **validate_mmjls**. These data regard the domain in which you want to perform simulations.
 
 ---------------
+
+### MMJLS variable **x(t)**
 
 - **[simulate_x_once]** Use this function to evolve the MMJLS of **x(t)** over time. It uses `Ac` and `Ad` to compute **x(t)**.
 
