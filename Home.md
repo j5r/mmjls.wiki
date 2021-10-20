@@ -73,6 +73,7 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
     BaseStruct = generate_parameters()
     BaseStruct = generate_parameters(n_markov)
     BaseStruct = generate_parameters(n_markov, sigma)
+    BaseStruct = generate_parameters([], sigma)
     ```
 
 - **[generate_parameters_with_T_well_defined]** Use this function to generate some valid data for the MMJLS with a well defined `opT`.
@@ -80,6 +81,7 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
     BaseStruct = generate_parameters_with_T_well_defined()
     BaseStruct = generate_parameters_with_T_well_defined(n_markov)
     BaseStruct = generate_parameters_with_T_well_defined(n_markov, sigma)
+    BaseStruct = generate_parameters_with_T_well_defined([], sigma)
     ```
 
 - **[generate_parameters_with_T_stable]** Use this function to generate some valid data for the MMJLS with a stable `opT`.
@@ -87,6 +89,7 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
     BaseStruct = generate_parameters_with_T_stable()
     BaseStruct = generate_parameters_with_T_stable(n_markov)
     BaseStruct = generate_parameters_with_T_stable(n_markov, sigma)
+    BaseStruct = generate_parameters_with_T_stable([], sigma)
     ```
 
 - **[recompute_parameters]** Use this function whenever you change some of the [parameters](#Parameters-of-the-MMJLS) since it will recompute the operators.
