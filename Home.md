@@ -91,7 +91,7 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
 
 - **[recompute_parameters]** Use this function whenever you change some of the [parameters](#Parameters-of-the-MMJLS) since it will recompute the operators.
     ```matlab
-    BaseStruct = recompute_parameters(BaseStruct )
+    BaseStruct = recompute_parameters(BaseStruct)
     BaseStruct = recompute_parameters(BaseStruct, needs_validation)
     ```
 
@@ -191,7 +191,6 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
     BaseStruct = define_domain(BaseStruct, t_max, c_sampling_time)
     BaseStruct = define_domain(BaseStruct, t_max, c_sampling_time, d_sampling_time)
 
-
     % Example
     BaseStruct  = 
 
@@ -241,6 +240,7 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
    ```matlab
    Struct = simulate_x_montecarlo(BaseStruct, x0, MC)
    Struct = simulate_x_montecarlo(BaseStruct, [], MC)
+
    % Example
    Struct = 
 
