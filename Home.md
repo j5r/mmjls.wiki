@@ -231,8 +231,9 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
        c_states: [1×1063 double]
        d_states: [1×1063 double]
          norm_x: [1×1063 double]
+
    % Retrieving the full domain, not partitioned by NaN
-   domain = sort(unique([Struct.c_domain, Struct.d_domain])); 
+   domain = unique([Struct.c_domain, Struct.d_domain]); 
    domain(isnan(domain)) = [];
    ```
 
