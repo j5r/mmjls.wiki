@@ -40,7 +40,7 @@ With `n` standing for the dimension of the variable `x`, state of the system; an
     BaseStruct = parse_mmjls(Ac, Ad, RateMatrix, ProbMatrix, initial_distrib, mu, sigma)
     
 
-    % Example. This is the base data structure.
+    % Example. This is the basic data structure.
     BaseStruct = 
 
     struct with fields:
